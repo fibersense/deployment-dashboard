@@ -1,5 +1,5 @@
 {
-  "generated_at": "Dec 15, 2026 06:08 UTC",
+  "generated_at": "Dec 16, 2026 06:06 UTC",
   "projects": [
     {
       "key": "SDO-2386",
@@ -28,6 +28,34 @@
         "red"
       ],
       "date": "2027-01-05"
+    },
+    {
+      "key": "SDO-2500",
+      "name": "ROR-CLS1 (Palau)",
+      "date_label": "Jan 15",
+      "quarter": "OTHER",
+      "parent_status": "Staging",
+      "ip": [
+        null,
+        null,
+        null,
+        "gray"
+      ],
+      "fiber": [
+        null,
+        null,
+        null,
+        "gray"
+      ],
+      "kml": null,
+      "quest": null,
+      "equipment": [
+        null,
+        null,
+        null,
+        "gray"
+      ],
+      "date": "2027-01-15"
     },
     {
       "key": "SDO-2458",
